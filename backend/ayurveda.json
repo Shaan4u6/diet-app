@@ -1,0 +1,137 @@
+[
+  {
+    "question": "what is ayurveda",
+    "answer": "Ayurveda is an ancient Indian system of medicine based on natural healing, balance of body, mind, and spirit.",
+    "keywords": ["define ayurveda", "ayurveda meaning", "ayurvedic medicine"]
+  },
+  {
+    "question": "benefits of turmeric",
+    "answer": "Turmeric helps reduce inflammation, boosts immunity, and supports digestion.",
+    "keywords": ["haldi benefits", "curcumin", "turmeric uses", "golden spice"]
+  },
+  {
+    "question": "ayurvedic treatment for cold",
+    "answer": "Ginger tea with honey, turmeric milk, and steam inhalation are common Ayurvedic remedies for cold.",
+    "keywords": ["cold remedy", "sardi treatment", "cough", "runny nose"]
+  },
+  {
+    "question": "how to stay healthy according to ayurveda",
+    "answer": "Follow a balanced diet (Satvik food), regular yoga, meditation, proper sleep, and seasonal detox practices like Panchakarma.",
+    "keywords": ["healthy lifestyle", "ayurvedic health tips", "stay fit", "wellness"]
+  },
+  {
+    "question": "ayurvedic remedy for digestion",
+    "answer": "Triphala, ginger, cumin, and buttermilk are recommended for improving digestion in Ayurveda.",
+    "keywords": ["indigestion", "gastric problem", "stomach ache", "digestion tips"]
+  },
+  {
+    "question": "ayurvedic remedy for stress",
+    "answer": "Ashwagandha, meditation, yoga, and proper sleep are suggested in Ayurveda to manage stress.",
+    "keywords": ["stress relief", "anxiety", "calm mind", "mental health"]
+  },
+  {
+    "question": "ayurvedic treatment for diabetes",
+    "answer": "Bitter gourd juice, fenugreek seeds, and regular exercise are commonly advised in Ayurveda for managing diabetes.",
+    "keywords": ["blood sugar", "madhumeha", "diabetes control", "sugar problem"]
+  },
+  {
+    "question": "ayurvedic treatment for hair fall",
+    "answer": "Bhringraj oil, amla, shikakai, and balanced diet are recommended in Ayurveda to reduce hair fall.",
+    "keywords": ["hair loss", "baldness", "hair thinning", "healthy hair"]
+  },
+  {
+    "question": "ayurvedic remedy for skin glow",
+    "answer": "Aloe vera, turmeric, neem, and sandalwood are suggested in Ayurveda for natural skin glow.",
+    "keywords": ["clear skin", "pimples", "acne", "beauty tips"]
+  },
+  {
+    "question": "ayurvedic treatment for joint pain",
+    "answer": "Massage with warm sesame oil, use of turmeric, and practicing yoga are common Ayurvedic remedies for joint pain.",
+    "keywords": ["arthritis", "knee pain", "body ache", "joint stiffness"]
+  },
+  {
+    "question": "ayurvedic treatment for immunity",
+    "answer": "Chyawanprash, giloy, tulsi, and a balanced diet are recommended in Ayurveda to boost immunity.",
+    "keywords": ["immunity booster", "resistance power", "strong body"]
+  },
+  {
+    "question": "ayurvedic remedy for acidity",
+    "answer": "Licorice root, fennel seeds, and cooling foods like cucumber are used in Ayurveda to treat acidity.",
+    "keywords": ["acid reflux", "heartburn", "gastric acidity", "stomach burn"]
+  },
+  {
+    "question": "ayurvedic treatment for obesity",
+    "answer": "Ayurveda suggests trikatu, honey water, regular exercise, and avoiding oily foods for weight management.",
+    "keywords": ["weight loss", "fat burn", "obesity cure", "slim body"]
+  },
+  {
+    "question": "ayurvedic treatment for asthma",
+    "answer": "Herbs like vasaka, tulsi, licorice, and pranayama are recommended in Ayurveda for asthma relief.",
+    "keywords": ["breathing problem", "respiratory issue", "wheezing"]
+  },
+  {
+    "question": "ayurvedic remedy for fever",
+    "answer": "Tulsi tea, coriander seeds, and light diet are suggested in Ayurveda for managing fever.",
+    "keywords": ["high temperature", "jwara", "flu fever", "viral fever"]
+  },
+  {
+    "question": "ayurvedic treatment for insomnia",
+    "answer": "Warm milk with nutmeg, Brahmi, meditation, and oil massage are used in Ayurveda to improve sleep.",
+    "keywords": ["sleep disorder", "no sleep", "restless night"]
+  },
+  {
+    "question": "ayurvedic remedy for constipation",
+    "answer": "Triphala, flax seeds, warm water, and fiber-rich foods are advised in Ayurveda for constipation.",
+    "keywords": ["no motion", "bowel problem", "stomach blockage"]
+  },
+  {
+    "question": "ayurvedic daily routine",
+    "answer": "Dinacharya includes waking up early, tongue cleaning, oil pulling, yoga, meditation, and balanced meals.",
+    "keywords": ["healthy habits", "daily health tips", "lifestyle"]
+  },
+  {
+    "question": "ayurvedic treatment for pimples",
+    "answer": "Neem paste, turmeric, sandalwood, and a satvik diet are recommended in Ayurveda for pimples.",
+    "keywords": ["acne", "skin breakout", "oily skin", "pimple cure"]
+  },
+  {
+    "question": "ayurvedic treatment for cough",
+    "answer": "Honey with ginger, turmeric milk, and licorice tea are commonly used remedies for cough in Ayurveda.",
+    "keywords": ["dry cough", "sardi khansi", "throat irritation"]
+  },
+  {
+    "question": "ayurvedic treatment for migraine",
+    "answer": "Ayurveda suggests nasya therapy with medicated oils, ginger tea, and relaxation techniques for migraine.",
+    "keywords": ["headache", "severe headache", "half headache", "migraine cure"]
+  },
+  {
+    "question": "ayurvedic body types",
+    "answer": "According to Ayurveda, there are three doshas: Vata, Pitta, and Kapha, which define body constitution.",
+    "keywords": ["dosha types", "prakriti", "vata pitta kapha"]
+  },
+  {
+    "question": "ayurvedic remedy for eye care",
+    "answer": "Triphala eye wash, cucumber slices, and regular blinking exercises are suggested in Ayurveda for eye care.",
+    "keywords": ["eye health", "weak eyesight", "tired eyes"]
+  },
+  {
+    "question": "ayurvedic treatment for liver health",
+    "answer": "Bhumyamalaki, kutki, and turmeric are beneficial in Ayurveda for liver detox and health.",
+    "keywords": ["liver detox", "jaundice remedy", "fatty liver"]
+  },
+  {
+    "question": "ayurvedic treatment for weight loss",
+    "answer": "Ayurveda suggests light meals, herbal teas, yoga, and herbs like Triphala and Guggulu for healthy weight loss.",
+    "keywords": ["lose weight", "fat loss", "reduce belly fat", "natural weight loss", "slim body"]
+  },
+  {
+    "question": "ayurvedic skincare tips",
+    "answer": "Neem, turmeric, aloe vera, and sandalwood are often used in Ayurveda for clear and healthy skin.",
+    "keywords": ["pimples", "acne", "glowing skin", "skin problems", "natural skincare"]
+  },
+  {
+    "question": "ayurvedic hair care",
+    "answer": "Ayurveda recommends using amla, bhringraj, hibiscus, and coconut oil for healthy hair.",
+    "keywords": ["hair fall", "dandruff", "long hair", "strong hair", "natural hair care"]
+  }
+]
